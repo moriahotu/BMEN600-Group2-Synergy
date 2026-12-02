@@ -1,0 +1,47 @@
+{
+  "created": "2026-11-11",
+  "source_dataset": "data/processed/classified_dataset_2020-2025.csv",
+  "sampling_frame": "Comparison set (IN_COMPARISON = 1), reports received 2020 to 2025",
+  "frame_size": {
+    "Silicone": 169205,
+    "Saline": 67930
+  },
+  "frame_order": "sorted by numeric MDR_REPORT_KEY before sampling",
+  "method": "pandas.DataFrame.sample(n=100, random_state=600) within each implant group",
+  "pandas_version": "3.0.5",
+  "numpy_version": "2.5.3",
+  "seed": 600,
+  "per_group": 100,
+  "presentation_order": "sample.sample(frac=1, random_state=600); REVIEW_ID R001 to R200 in that order",
+  "practice_reports": "5 per group from the remaining reports, random_state=601",
+  "sampled_report_keys_sha256": "3d1615026ff5eb1aeaf66fc3cb7eacb8d8507b7d407d9baed1b76e4ec88c0ea8",
+  "sample_composition": {
+    "by_group": {
+      "Saline": 100,
+      "Silicone": 100
+    },
+    "by_year": {
+      "2020": 39,
+      "2021": 34,
+      "2022": 30,
+      "2023": 33,
+      "2024": 37,
+      "2025": 27
+    },
+    "by_manufacturer_group": {
+      "Allergan": 114,
+      "Mentor": 78,
+      "Not reported": 5,
+      "Sientra / Tiger Aesthetics": 2,
+      "Other": 1
+    },
+    "primary_category": {
+      "Mechanical only": 86,
+      "Biological only": 69,
+      "Neither (other reported problem)": 24,
+      "Mechanical and biological": 15,
+      "Not classifiable (no informative reason or clinical code)": 6
+    }
+  },
+  "note": "A simple random sample of 100 per group gives about +/-10 percentage points of precision for a proportion near 50% within each group. Rare labels (leak, infection, systemic symptoms) will have few positive reports and wide intervals."
+}

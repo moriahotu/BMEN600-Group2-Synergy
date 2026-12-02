@@ -1,0 +1,6 @@
+Status,Check,Detail
+PASS,"Weighted mechanical sensitivity, COMBINED",84.3 vs 84.3
+PASS,"Weighted mechanical sensitivity, CODE",0.0 vs 0.0
+PASS,"Weighted mechanical sensitivity, DEVCODE",99.5 vs 99.5
+PASS,Consensus follows the agreement-then-adjudicator rule,"7 adjudicated labels, 0 mismatches"
+NOTE,Asma and Nazanin identical labels,1593 of 1600

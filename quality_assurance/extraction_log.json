@@ -1,0 +1,172 @@
+{
+  "run_started": "2026-11-11 19:51:05",
+  "files": {
+    "device2020.zip": {
+      "sha256": "2a70246bbd75e69296edaf523f06436d54e414cf37616bb2818c4d035c52d12f",
+      "bytes_zip": 57465130,
+      "member": "DEVICE2020.txt",
+      "bytes_uncompressed": 388375581,
+      "rows_read": 1567919,
+      "rows_repaired": 6,
+      "rows_with_extra_separators": 0
+    },
+    "device2021.zip": {
+      "sha256": "3f8502baa09a020b7340b64ae5ad78e361031c054d3df3289db8d3396481eb2f",
+      "bytes_zip": 69836955,
+      "member": "DEVICE2021.txt",
+      "bytes_uncompressed": 495170495,
+      "rows_read": 2032835,
+      "rows_repaired": 3,
+      "rows_with_extra_separators": 0
+    },
+    "device2022.zip": {
+      "sha256": "4f057893c42d533c3a56c7d8dec15f3526574c8cc4ee3d291770281aea314128",
+      "bytes_zip": 87069078,
+      "member": "DEVICE2022.txt",
+      "bytes_uncompressed": 713457310,
+      "rows_read": 2954980,
+      "rows_repaired": 23,
+      "rows_with_extra_separators": 0
+    },
+    "device2023.zip": {
+      "sha256": "8d3fb8e41d29fdefdab39194b458142c1339768a714cd1240dd62ffe54e42b6b",
+      "bytes_zip": 85109630,
+      "member": "DEVICE2023.txt",
+      "bytes_uncompressed": 577806209,
+      "rows_read": 2345004,
+      "rows_repaired": 104,
+      "rows_with_extra_separators": 0
+    },
+    "device2024.zip": {
+      "sha256": "d637c520cb976dbd7fffd7d2da486486001e19b1e7a36a6b76a05cf20982ebec",
+      "bytes_zip": 100046684,
+      "member": "DEVICE2024.txt",
+      "bytes_uncompressed": 651757096,
+      "rows_read": 2629372,
+      "rows_repaired": 38,
+      "rows_with_extra_separators": 0
+    },
+    "device2025.zip": {
+      "sha256": "d57f08e13d05e2fe0b85b398410873e3faa45455d139a7567507dcad4d79a76c",
+      "bytes_zip": 108466863,
+      "member": "DEVICE2025.txt",
+      "bytes_uncompressed": 724863768,
+      "rows_read": 2887987,
+      "rows_repaired": 16,
+      "rows_with_extra_separators": 0
+    },
+    "mdrfoithru2025.zip": {
+      "sha256": "f29f23e21fcee23937abbe01600484b45c1c4285c91e11cf618a96159bbf11a5",
+      "bytes_zip": 717482502,
+      "member": "mdrfoiThru2025.txt",
+      "bytes_uncompressed": 6803681977,
+      "rows_read": 23633179,
+      "rows_repaired": 3341,
+      "rows_with_extra_separators": 3
+    },
+    "patientthru2025.zip": {
+      "sha256": "ae1c2b0ce7d6db1c1987caff95eda0d696df4ca3c48eb9a3bcd59dfd69b3f420",
+      "bytes_zip": 137853215,
+      "member": "patientThru2025.txt",
+      "bytes_uncompressed": 995420513,
+      "rows_read": 23619555,
+      "rows_repaired": 0,
+      "rows_with_extra_separators": 0
+    },
+    "patientproblemcode_thru2025.zip": {
+      "sha256": "6664934a93cb359c667b4e968deb173f81bc1cff0ef45f365569838913c6ae69",
+      "bytes_zip": 194732444,
+      "member": "patientproblemcode_thru2025.txt",
+      "bytes_uncompressed": 1643151441,
+      "rows_read": 29077432,
+      "rows_repaired": 0,
+      "rows_with_extra_separators": 0
+    },
+    "foidevproblem_thru2025.zip": {
+      "sha256": "3f6deb2ea42d766ceca44b12fd2fe4932ff0518476b03b280371e29950f89a86",
+      "bytes_zip": 76764511,
+      "member": "foidevproblem_thru2025.txt",
+      "bytes_uncompressed": 423499288,
+      "rows_read": 29198732,
+      "rows_repaired": 0,
+      "rows_with_extra_separators": 0
+    },
+    "foitext2020.zip": {
+      "sha256": "25f9642a01b405ef84ff2f749681b0007a4d10a5dc5980e49efb986362d486d3",
+      "bytes_zip": 341527287,
+      "member": "foitext2020.txt",
+      "bytes_uncompressed": 2072732106,
+      "rows_read": 4020738,
+      "rows_repaired": 0,
+      "rows_with_extra_separators": 0
+    },
+    "foitext2021.zip": {
+      "sha256": "8ae9c95c5995e707d7a75d25703d9525d380b42ed6af9be43fbeaeec426cf078",
+      "bytes_zip": 395407502,
+      "member": "foitext2021.txt",
+      "bytes_uncompressed": 2346985867,
+      "rows_read": 4872211,
+      "rows_repaired": 0,
+      "rows_with_extra_separators": 0
+    },
+    "foitext2022.zip": {
+      "sha256": "fe5995dbfdf9a0e47fc22c434dd5d29939bd0393456425b0909bdd14b13cdf10",
+      "bytes_zip": 476395039,
+      "member": "foitext2022.txt",
+      "bytes_uncompressed": 3396365320,
+      "rows_read": 6640117,
+      "rows_repaired": 0,
+      "rows_with_extra_separators": 0
+    },
+    "foitext2023.zip": {
+      "sha256": "c165f419b9ebe11b6ad89b76fb7cedc6f2e087657c5a0c3d9ba2713dc3d4816b",
+      "bytes_zip": 516032347,
+      "member": "foitext2023.txt",
+      "bytes_uncompressed": 3296689317,
+      "rows_read": 5445995,
+      "rows_repaired": 0,
+      "rows_with_extra_separators": 0
+    },
+    "foitext2024.zip": {
+      "sha256": "036c3959993ab1d761d59e9b0fbd05c92a6c95563e2ff58c461b40a336719f18",
+      "bytes_zip": 566861769,
+      "member": "foitext2024.txt",
+      "bytes_uncompressed": 3294750469,
+      "rows_read": 6092428,
+      "rows_repaired": 0,
+      "rows_with_extra_separators": 0
+    },
+    "foitext2025.zip": {
+      "sha256": "8c3bad0947690ae0d20b6227a609a95fe56c4dd1dd321398793b73b53b324fc5",
+      "bytes_zip": 636252532,
+      "member": "foitext2025.txt",
+      "bytes_uncompressed": 3776848762,
+      "rows_read": 6584637,
+      "rows_repaired": 0,
+      "rows_with_extra_separators": 0
+    },
+    "patientproblemcodes2026.zip": {
+      "sha256": "df76eac2c57b99734d8e2d2eec487f9a419e5c43e1728ceac2a6a201aea116f2",
+      "copied_to": "patient_problem_code_dictionary.csv"
+    },
+    "deviceproblemcodes2025.zip": {
+      "sha256": "bea877b445701b29ceb8e5c1cbd376fb176a8631f3668441c19a3cbada70dd15",
+      "copied_to": "device_problem_code_dictionary.csv"
+    }
+  },
+  "outputs": {
+    "breast_implant_devices_2020_2025.csv": 241339,
+    "breast_implant_master.csv": 237194,
+    "breast_implant_patients.csv": 236962,
+    "breast_implant_patient_problem_codes.csv": 283803,
+    "breast_implant_device_problem_codes.csv": 260253,
+    "breast_implant_narratives_2020.csv": 117722,
+    "breast_implant_narratives_2021.csv": 109868,
+    "breast_implant_narratives_2022.csv": 144236,
+    "breast_implant_narratives_2023.csv": 135538,
+    "breast_implant_narratives_2024.csv": 144060,
+    "breast_implant_narratives_2025.csv": 138698
+  },
+  "unique_report_keys_from_devices": 237194,
+  "run_finished": "2026-11-11 19:55:32"
+}

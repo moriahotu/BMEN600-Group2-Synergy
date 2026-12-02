@@ -1,0 +1,6 @@
+Rule,Met
+Sensitivity higher than the old method,True
+Exact McNemar p < 0.05,True
+PPV of the new method at least 90%,True
+PPV drop no more than 5 points,True
+Text-based identification counts as an improvement,True

@@ -1,0 +1,8 @@
+Measure,Value
+Reports eligible for matching (all five fields present),167783.0
+Probable pairs,27770.0
+Reports in probable pairs,55540.0
+Reports in clusters of three or more (not collapsed),21353.0
+Paired reports mentioning one side or a bilateral case (%),46.7
+S3b: probable pairs with problem codes allowed to differ,27658.0
+S3b: pairs whose problem codes differ,8634.0

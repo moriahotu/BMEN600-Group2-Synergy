@@ -1,0 +1,33 @@
+Check level,Check,Status,Detail
+1 Data,Device rows (independent count),PASS,"241,339"
+1 Data,Unique reports (independent count),PASS,"237,194 vs dataset 237,194"
+1 Data,Implant group counts match,PASS,"{'Silicone': 169238, 'Saline': 67937, 'Both': 19}"
+1 Data,Every report has one master record,PASS,"237,194 master rows"
+1 Data,"All six years 2020 to 2025 present, none outside",PASS,"{'2020': 38309, '2021': 34707, '2022': 44458, '2023': 39738, '2024': 39737, '2025': 40245}"
+1 Data,Comparison denominators (independent),PASS,"independent {'Silicone': 169205, 'Saline': 67930}; pipeline {'Silicone': 169205, 'Saline': 67930}"
+1 Data,Flow diagram arithmetic closes,PASS,"{'Device records with product code FTR or FWM, received 2020 to 2025': 241339, 'Unique reports (MDR report keys) linked to master records': 237194, 'Excluded: report lists both FTR and FWM': 19, 'Excluded: no patient-problem code (silicone)': 33, 'Excluded: no patient-problem code (saline)': 7, 'Silicone reports in comparison': 169205, 'Saline reports in comparison': 67930}"
+1 Data,Denominator in every whole-group table equals the comparison N,PASS,all tables
+1 Data,Mutually exclusive categories sum to N,PASS,"{'Silicone': 169205, 'Saline': 67930}"
+1 Data,Annual counts sum to group totals,PASS,
+1 Data,Sensitivity S0 equals the primary table,PASS,
+1 Data,No duplicate report keys in the analysis dataset,PASS,
+2 Code,Reason label RUPTURE: concatenated vs per-row matching,PASS,29 reports differ (statement crossing a text-row boundary); tolerance 0.1%
+2 Code,Reason label DEFLATION: concatenated vs per-row matching,PASS,11 reports differ (statement crossing a text-row boundary); tolerance 0.1%
+2 Code,Reason label CAPSULAR_CONTRACTURE: concatenated vs per-row matching,PASS,19 reports differ (statement crossing a text-row boundary); tolerance 0.1%
+2 Code,Silicone: primary counts recomputed from raw codes,PASS,"mechanical 68,234 vs 68,234; biological 99,523 vs 99,523"
+2 Code,Saline: primary counts recomputed from raw codes,PASS,"mechanical 44,116 vs 44,116; biological 16,386 vs 16,386"
+2 Statistics,Wilson and Newcombe intervals and chi-square match statsmodels/scipy,PASS,largest absolute difference 0.00e+00
+2 Statistics,Cohen's kappa matches statsmodels (simulated labels),PASS,0.780837 vs 0.780837
+2 Statistics,Large-sample assumptions for chi-square tests,PASS,smallest expected count 228
+2 Statistics,Independence of reports,NOTE,Not satisfied: probable paired reports exist (Table T7c); intervals are too narrow. Sensitivity S3 collapses pairs.
+2 Validation,"Blinded dataset has no identifiers, groups or machine labels",PASS,
+2 Validation,MDR report keys do not appear in the blinded narratives,PASS,0
+2 Validation,Sample is 100 silicone and 100 saline from the comparison set,PASS,"{'Saline': 100, 'Silicone': 100}"
+2 Validation,Asma worksheet columns are blinded,PASS,"REVIEW_ID, EVENT_DESCRIPTION, MANUFACTURER_NARRATIVE, RUPTURE, DEFLATION, LEAK, CAPSULAR_CONTRACTURE, INFECTION, PAIN, OTHER_LOCAL_BIOLOGICAL, SYSTEMIC_SYMPTOMS, NOTES"
+2 Validation,Nazanin worksheet columns are blinded,PASS,"REVIEW_ID, EVENT_DESCRIPTION, MANUFACTURER_NARRATIVE, RUPTURE, DEFLATION, LEAK, CAPSULAR_CONTRACTURE, INFECTION, PAIN, OTHER_LOCAL_BIOLOGICAL, SYSTEMIC_SYMPTOMS, NOTES"
+2 Validation,Sampling record seed is the approved seed,PASS,
+1 Data,Midterm 2024-2025 values reproduced or explained,PASS,6 of 18 exact; see midterm_reconciliation.csv
+3 Presentation,Every registered number in the Results text equals its source table cell,PASS,224 numbers checked; 0 mismatches
+3 Presentation,Numbers in the Results text without a registry entry,PASS,"0 unregistered tokens (years, table and figure numbers, the 95% level and the 100/200 validation sample sizes excluded): []"
+3 Presentation,Figure2_mechanical_biological_by_group data equal the analysis tables,PASS,
+3 Presentation,Figure4_specific_complications data equal the analysis tables,PASS,

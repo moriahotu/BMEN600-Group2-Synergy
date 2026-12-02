@@ -1,3 +1,9 @@
-pandas>=2.0
-numpy>=1.24
-matplotlib>=3.7
+# Python 3.13.x (tested with 3.13.18)
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+openpyxl==3.1.5
+pillow==12.3.0
+# Node.js 22 with the npm package docx 9.x for step 12 (Results .docx): npm install docx

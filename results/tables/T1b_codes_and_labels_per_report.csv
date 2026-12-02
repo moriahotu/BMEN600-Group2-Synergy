@@ -1,0 +1,9 @@
+Group,Measure,n,N,%,95% CI
+Silicone,Two or more patient-problem codes,24434.0,169205,14.4,14.3 to 14.6
+Silicone,Two or more clinical patient-problem codes,21470.0,169205,12.7,12.5 to 12.8
+Silicone,Both mechanical and biological (main classification),18382.0,169205,10.9,10.7 to 11.0
+Silicone,Median patient-problem codes per report,1.0,169205,,
+Saline,Two or more patient-problem codes,5761.0,67930,8.5,8.3 to 8.7
+Saline,Two or more clinical patient-problem codes,4670.0,67930,6.9,6.7 to 7.1
+Saline,Both mechanical and biological (main classification),3330.0,67930,4.9,4.7 to 5.1
+Saline,Median patient-problem codes per report,1.0,67930,,

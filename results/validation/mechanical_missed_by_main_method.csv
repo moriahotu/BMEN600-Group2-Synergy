@@ -1,0 +1,20 @@
+REVIEW_ID,IMPLANT_TYPE,MFR_GROUP,Reason statement
+R004,Saline,Other,No reason statement
+R006,Silicone,Not reported,No reason statement
+R028,Silicone,Allergan,No reason statement
+R030,Saline,Mentor,Statement gives no reason
+R043,Saline,Mentor,Statement gives no reason
+R059,Silicone,Allergan,Statement names another problem only
+R078,Saline,Mentor,Statement gives no reason
+R085,Saline,Mentor,No reason statement
+R099,Saline,Allergan,No reason statement
+R101,Silicone,Mentor,Statement gives no reason
+R108,Saline,Mentor,Statement gives no reason
+R120,Silicone,Allergan,Statement names another problem only
+R144,Saline,Mentor,No reason statement
+R147,Silicone,Allergan,No reason statement
+R149,Saline,Mentor,No reason statement
+R156,Saline,Allergan,No reason statement
+R160,Saline,Mentor,No reason statement
+R167,Silicone,Mentor,Statement gives no reason
+R177,Saline,Allergan,No reason statement

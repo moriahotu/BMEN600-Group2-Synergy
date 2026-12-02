@@ -1,0 +1,19 @@
+Group,Subset,Measure,n,N,%,95% CI low,95% CI high
+Silicone,Coded Failure of Implant (1924),Reason statement present,38623,39857,96.90393155531024,96.7293113734995,97.06951130972385
+Silicone,Coded Failure of Implant (1924),Statement gives a reason,38591,39857,96.82364452919187,96.64691376966059,96.99135033612751
+Silicone,Coded Failure of Implant (1924),Reason statement names a mechanical cause,37134,39857,93.16807587123968,92.91620702405338,93.41162435288634
+Silicone,Coded Failure of Implant (1924),Reason statement: rupture,36784,39857,92.28993652306997,92.0239621120587,92.54775982418302
+Silicone,Coded Failure of Implant (1924),Reason statement: deflation,291,39857,0.7301101437639561,0.6511483191151103,0.818568418866734
+Silicone,Coded Failure of Implant (1924),Device-problem code: mechanical,39035,39857,97.93762701658429,97.79341174996449,98.0726026177376
+Silicone,Mechanical complication by the primary classification,Coded Rupture (2208),2068,68234,3.030747134859454,2.904738526361646,3.1620440246646093
+Silicone,Mechanical complication by the primary classification,Coded Failure of Implant (1924),37136,68234,54.42448046428467,54.05055254655329,54.79791022852398
+Silicone,Mechanical complication by the primary classification,Mechanical device-problem code,67524,68234,98.95946302429874,98.88052047919206,99.03289320978
+Saline,Coded Failure of Implant (1924),Reason statement present,28812,29817,96.62943958144683,96.41851464518237,96.8283511027155
+Saline,Coded Failure of Implant (1924),Statement gives a reason,28808,29817,96.61602441560184,96.40470845625107,96.81533041618438
+Saline,Coded Failure of Implant (1924),Reason statement names a mechanical cause,28415,29817,95.2979843713318,95.05182354905219,95.53247480920167
+Saline,Coded Failure of Implant (1924),Reason statement: rupture,5253,29817,17.617466545930174,17.189226080974564,18.054049912205006
+Saline,Coded Failure of Implant (1924),Reason statement: deflation,23282,29817,78.08297280075125,77.60981798701188,78.54889243410675
+Saline,Coded Failure of Implant (1924),Device-problem code: mechanical,29531,29817,99.04081564208337,98.92369485249695,99.14530175976878
+Saline,Mechanical complication by the primary classification,Coded Rupture (2208),5,44116,0.011333756460241182,0.00484119739125457,0.026531215480203877
+Saline,Mechanical complication by the primary classification,Coded Failure of Implant (1924),28415,44116,64.40973796355064,63.96172341984108,64.85524323192405
+Saline,Mechanical complication by the primary classification,Mechanical device-problem code,43825,44116,99.34037537401396,99.26042330689478,99.4117354329151

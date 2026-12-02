@@ -1,0 +1,20 @@
+{
+  "recorded": "2026-11-27",
+  "recorded_before_labels_seen": true,
+  "reviewers": ["Asma Sadia Khan", "Nazanin Askari"],
+  "adjudicator": "Moriah Inyang-Otu (Ukeme Inyang)",
+  "reference_standard": "Consensus labels: labels both reviewers agreed on independently, then labels agreed after discussion, then the adjudicator's decision for any disagreement still open. Reviewers did not see the automated labels.",
+  "primary_unclear_handling": "Unclear excluded for that label; Unclear counted as Yes and as No reported as sensitivity analyses",
+  "text_improves_identification": {
+    "label": "MECHANICAL",
+    "new_method": "COMBINED",
+    "old_method": "CODE",
+    "alpha": 0.05,
+    "min_ppv": 90,
+    "max_ppv_drop": 5,
+    "statement": "Reading the written reason for reoperation improves identification of mechanical complications if, against the consensus labels and weighted to the 2020 to 2025 group sizes, the sensitivity of the combined method is higher than that of patient-problem codes alone with an exact McNemar p below 0.05, while the positive predictive value of the combined method is at least 90% and no more than 5 percentage points below that of codes alone."
+  },
+  "misclassification_correction": "Rogan-Gladen correction of the observed mechanical and biological shares in each implant group, using group-specific sensitivity and specificity of the combined method; 2000 within-group bootstrap resamples, seed 600",
+  "main_accuracy_claims_limited_to": ["MECHANICAL", "BIOLOGICAL", "RUPTURE", "DEFLATION", "CAPSULAR_CONTRACTURE"],
+  "rare_labels_descriptive_only": ["LEAK", "INFECTION", "PAIN", "OTHER_LOCAL_BIOLOGICAL", "SYSTEMIC_SYMPTOMS"]
+}

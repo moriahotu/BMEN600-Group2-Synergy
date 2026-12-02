@@ -1,0 +1,42 @@
+step,check,result,decision
+device,Device rows with product code FTR or FWM,"241,339",
+device,Unique report keys on those rows,"237,194",
+device,Exact duplicate device rows,0,none removed
+device,Repeated report key + device sequence number,0,
+device,Reports with more than one FTR/FWM device row,"3,971 (max 12 rows)",device rows summarized to one row per report
+device,Reports appearing in more than one annual device file,0,
+device,Device rows with an unparsable DATE_RECEIVED,0,
+device,Implant year present but outside 1960 to 2026 or not numeric,5,set to missing
+device,Device rows with removal year before implant year,11,duration set to missing for these rows
+device,Device rows whose name states the other fill type than the product code,464,product code kept as the rule; reports flagged (FILL_NAME_CONFLICT)
+device,Device rows named as tissue expanders,12,kept; reports flagged (EXPANDER_BY_NAME)
+device,Reports by implant group (device codes),"Silicone=169,238; Saline=67,937; Both=19",
+master,Master rows matched to breast implant report keys,"237,194",
+master,Repeated report keys in the master extract,0,
+master,Breast implant reports without a master record,0,
+master,Master DATE_RECEIVED not parsable,0,
+master,Master and device DATE_RECEIVED agree,"237,194 of 237,194",
+master,Master receipt year equals the device file year,"237,194 of 237,194",
+inclusion,Reports with master receipt year outside 2020 to 2025,0,
+master,Reporting manufacturer (G1) name blank,"61,254 (by year: 2020 36,978, 2021 22,614, 2022 428, 2023 585, 2024 368, 2025 281)",manufacturer group taken from the device record for these reports
+master,Reporting-manufacturer group equals device-manufacturer group,"236,517 of 237,194",
+patient,Patient rows for breast implant reports,"236,962",
+patient,Repeated report key + patient sequence number,0,
+patient,Reports with more than one patient record,0,
+patient,"Age blank, NA or unknown","63,298",missing
+patient,Age given without a unit or outside 0 to 110 years,81,set to missing (unit cannot be assumed)
+problem,Patient-problem rows for breast implant reports,"283,803",
+problem,Same code repeated within a report,0,counted once per report
+problem,Problem codes absent from the FDA dictionary,0,
+device problem,Device-problem rows (unique per report),"260,253",0 repeated codes counted once
+device problem,Device-problem codes absent from the FDA dictionary,1,4542
+narrative,Narrative rows for included reports,"790,122",
+narrative,Repeated narrative text keys,0,kept once
+narrative,Included reports with any narrative text,"237,191 of 237,194",
+narrative,Narrative text types present,"D=356,699, N=433,423",
+inclusion,Silicone: reports received 2020 to 2025,"169,238",
+inclusion,Saline: reports received 2020 to 2025,"67,937",
+inclusion,Both: reports received 2020 to 2025,19,
+inclusion,Reports listing both FTR and FWM,19,excluded from the two-group comparison
+inclusion,Single-group reports with no patient-problem code,"40 (Silicone 33, Saline 7)",excluded from the comparison denominator
+inclusion,Reports in the two-group comparison,"237,135 (Silicone 169,205, Saline 67,930)",
