@@ -167,4 +167,4 @@ Every task has leads and reviewers, and each member leads some tasks and reviews
 - Study years moved into `midterm/scripts/config.py`.
 - Added the year-by-year comparison (Table 5).
 
-The graded version is the final organization commit on the main branch, linked in our D2L submission.
+The graded version is commit [6bf884c](https://github.com/moriahotu/BMEN600-Group2-Synergy/commit/6bf884c394f3e160372cc60f8a04497a3029a74c).
