@@ -2,3 +2,8 @@ data/raw/*
 data/processed/*
 __pycache__/
 .DS_Store
+midterm/data/
+manual_validation/completed/
+Reviewer_Worksheet_*.xlsx
+automated_classification_key.csv
+consensus_labels.csv

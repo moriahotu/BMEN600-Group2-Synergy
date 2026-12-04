@@ -1,0 +1,23 @@
+Label,Group,Reports,Yes (reviewer 1),Yes (reviewer 2),Unclear (reviewer 1),Unclear (reviewer 2),Agreement % (3 categories),Kappa (3 categories),Kappa 95% CI low,Kappa 95% CI high,Agreement % (Yes vs not Yes),Kappa (Yes vs not Yes),Kappa binary 95% CI low,Kappa binary 95% CI high,Pair,Panel,Method,Unclear handling,Implant group,TP,FN,FP,TN,Sensitivity,Sensitivity 95% CI,Specificity,Specificity 95% CI,PPV,PPV 95% CI,NPV,NPV 95% CI
+MECHANICAL,Whole sample (100 per group),200,119.0,119.0,8.0,8.0,100.0,1.0,1.0,1.0,100.0,1.0,1.0,1.0,Reviewer 1 and reviewer 2,A,,,,,,,,,,,,,,,
+BIOLOGICAL,Whole sample (100 per group),200,93.0,93.0,12.0,9.0,98.5,0.973,0.942,1.003,100.0,1.0,1.0,1.0,Reviewer 1 and reviewer 2,A,,,,,,,,,,,,,,,
+RUPTURE,Whole sample (100 per group),200,49.0,49.0,10.0,9.0,99.5,0.989,0.966,1.011,100.0,1.0,1.0,1.0,Reviewer 1 and reviewer 2,A,,,,,,,,,,,,,,,
+DEFLATION,Whole sample (100 per group),200,70.0,70.0,2.0,2.0,100.0,1.0,1.0,1.0,100.0,1.0,1.0,1.0,Reviewer 1 and reviewer 2,A,,,,,,,,,,,,,,,
+CAPSULAR_CONTRACTURE,Whole sample (100 per group),200,70.0,70.0,10.0,10.0,100.0,1.0,1.0,1.0,100.0,1.0,1.0,1.0,Reviewer 1 and reviewer 2,A,,,,,,,,,,,,,,,
+MECHANICAL,Whole sample (100 per group),200,119.0,117.0,8.0,6.0,96.5,0.931,0.882,0.98,98.0,0.959,0.919,0.999,Reviewer 1 and adjudicator,A,,,,,,,,,,,,,,,
+BIOLOGICAL,Whole sample (100 per group),200,93.0,95.0,12.0,5.0,91.5,0.843,0.774,0.911,94.0,0.88,0.814,0.946,Reviewer 1 and adjudicator,A,,,,,,,,,,,,,,,
+RUPTURE,Whole sample (100 per group),200,49.0,59.0,10.0,7.0,91.0,0.802,0.717,0.886,94.0,0.848,0.766,0.931,Reviewer 1 and adjudicator,A,,,,,,,,,,,,,,,
+DEFLATION,Whole sample (100 per group),199,69.0,67.0,2.0,4.0,98.0,0.957,0.916,0.998,99.0,0.978,0.947,1.008,Reviewer 1 and adjudicator,A,,,,,,,,,,,,,,,
+CAPSULAR_CONTRACTURE,Whole sample (100 per group),200,70.0,72.0,10.0,4.0,94.5,0.89,0.83,0.95,97.0,0.934,0.883,0.986,Reviewer 1 and adjudicator,A,,,,,,,,,,,,,,,
+MECHANICAL,Whole sample (100 per group),200,119.0,117.0,8.0,6.0,96.5,0.931,0.882,0.98,98.0,0.959,0.919,0.999,Reviewer 2 and adjudicator,A,,,,,,,,,,,,,,,
+BIOLOGICAL,Whole sample (100 per group),200,93.0,95.0,9.0,5.0,92.0,0.85,0.782,0.918,94.0,0.88,0.814,0.946,Reviewer 2 and adjudicator,A,,,,,,,,,,,,,,,
+RUPTURE,Whole sample (100 per group),200,49.0,59.0,9.0,7.0,90.5,0.789,0.703,0.876,94.0,0.848,0.766,0.931,Reviewer 2 and adjudicator,A,,,,,,,,,,,,,,,
+DEFLATION,Whole sample (100 per group),199,69.0,67.0,2.0,4.0,98.0,0.957,0.916,0.998,99.0,0.978,0.947,1.008,Reviewer 2 and adjudicator,A,,,,,,,,,,,,,,,
+CAPSULAR_CONTRACTURE,Whole sample (100 per group),200,70.0,72.0,10.0,4.0,94.5,0.89,0.83,0.95,97.0,0.934,0.883,0.986,Reviewer 2 and adjudicator,A,,,,,,,,,,,,,,,
+MECHANICAL,,192,,,,,,,,,,,,,,B,CODE,Unclear excluded,"Both, weighted to 2020-2025 group sizes",,,,,0.0,0.0 to 0.0 (bootstrap),100.0,100.0 to 100.0 (bootstrap),,,44.0,37.0 to 51.5 (bootstrap)
+MECHANICAL,,192,,,,,,,,,,,,,,B,REASON,Unclear excluded,"Both, weighted to 2020-2025 group sizes",,,,,84.3,76.9 to 91.0 (bootstrap),100.0,100.0 to 100.0 (bootstrap),100.0,100.0 to 100.0 (bootstrap),83.4,75.8 to 90.5 (bootstrap)
+MECHANICAL,,192,,,,,,,,,,,,,,B,COMBINED,Unclear excluded,"Both, weighted to 2020-2025 group sizes",,,,,84.3,76.9 to 91.0 (bootstrap),100.0,100.0 to 100.0 (bootstrap),100.0,100.0 to 100.0 (bootstrap),83.4,75.8 to 90.5 (bootstrap)
+MECHANICAL,,192,,,,,,,,,,,,,,B,REASON_EXPANDED,Unclear excluded,"Both, weighted to 2020-2025 group sizes",,,,,85.4,78.0 to 91.9 (bootstrap),100.0,100.0 to 100.0 (bootstrap),100.0,100.0 to 100.0 (bootstrap),84.3,76.6 to 91.3 (bootstrap)
+MECHANICAL,,192,,,,,,,,,,,,,,B,EXTENDED,Unclear excluded,"Both, weighted to 2020-2025 group sizes",,,,,85.4,78.0 to 91.9 (bootstrap),100.0,100.0 to 100.0 (bootstrap),100.0,100.0 to 100.0 (bootstrap),84.3,76.6 to 91.3 (bootstrap)
+MECHANICAL,,192,,,,,,,,,,,,,,B,DEVCODE,Unclear excluded,"Both, weighted to 2020-2025 group sizes",,,,,99.5,98.1 to 100.0 (bootstrap),98.3,94.6 to 100.0 (bootstrap),98.7,95.7 to 100.0 (bootstrap),99.3,97.7 to 100.0 (bootstrap)
+MECHANICAL,,192,,,,,,,,,,,,,,B,ANYTEXT,Unclear excluded,"Both, weighted to 2020-2025 group sizes",,,,,100.0,100.0 to 100.0 (bootstrap),94.6,88.8 to 98.8 (bootstrap),95.9,91.5 to 99.1 (bootstrap),100.0,100.0 to 100.0 (bootstrap)

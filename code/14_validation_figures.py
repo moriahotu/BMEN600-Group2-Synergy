@@ -45,13 +45,13 @@ pf = pd.read_csv(SRC / "classification_performance.csv")
 fig, (a, b) = plt.subplots(1, 2, figsize=(8.2, 4.0), gridspec_kw={"wspace": 1.05, "width_ratios": [0.8, 1.2]})
 
 k = ag[ag["Group"].str.startswith("Whole") & ag["Label"].isin(LAB)].set_index("Label").loc[list(LAB)]
-pairs = [("Asma and Nazanin", k, SENS, "o")]
+pairs = [("Reviewer 1 and reviewer 2", k, SENS, "o")]
 extra = SRC / "interrater_agreement_with_adjudicator.csv"
 if extra.exists():
     ex = pd.read_csv(extra)
     ex = ex[ex["Group"].str.startswith("Whole") & ex["Label"].isin(LAB)]
-    pairs += [("Asma and Moriah", ex[ex["Pair"] == "Asma vs Moriah"].set_index("Label").loc[list(LAB)], PPV, "s"),
-              ("Nazanin and Moriah", ex[ex["Pair"] == "Nazanin vs Moriah"].set_index("Label").loc[list(LAB)], INK, "D")]
+    pairs += [("Reviewer 1 and adjudicator", ex[ex["Pair"] == "Asma vs Moriah"].set_index("Label").loc[list(LAB)], PPV, "s"),
+              ("Reviewer 2 and adjudicator", ex[ex["Pair"] == "Nazanin vs Moriah"].set_index("Label").loc[list(LAB)], INK, "D")]
 y = np.arange(len(LAB))
 offs = np.linspace(-0.22, 0.22, len(pairs)) if len(pairs) > 1 else [0]
 for (name, d, colour, mk), off in zip(pairs, offs):
@@ -59,7 +59,7 @@ for (name, d, colour, mk), off in zip(pairs, offs):
     lo = (v - d["Kappa binary 95% CI low"]).clip(lower=0)
     hi = (d["Kappa binary 95% CI high"].clip(upper=1) - v).clip(lower=0)
     a.errorbar(v, y + off, xerr=[lo, hi], fmt=mk, color=colour, ms=4, elinewidth=0.9, capsize=1.5, label=name)
-a.set_yticks(y, [LAB[l] for l in LAB]); a.invert_yaxis(); a.set_xlim(0, 1.02)
+a.set_yticks(y, [LAB[l] for l in LAB]); a.invert_yaxis(); a.set_xlim(0, 1.06)
 a.set_xlabel("Cohen's kappa, Yes versus not Yes (95% CI)"); a.set_title("A. Reviewer agreement", loc="left")
 a.grid(axis="x", color=GRID, lw=0.6); a.set_axisbelow(True)
 if len(pairs) > 1:
@@ -79,7 +79,7 @@ for off, col, colour, lab in ((-0.17, "Sensitivity", SENS, "Sensitivity"), (0.17
         lo, hi = ci(p.loc[m, f"{col} 95% CI"]) if p.loc[m, f"{col} 95% CI"] != "n/a" else (v, v)
         b.errorbar(v, yi + off, xerr=[[v - lo], [hi - v]], fmt="o", color=colour, ms=4.5, elinewidth=0.9,
                    capsize=1.5)
-b.set_yticks(y, [NAMES[m] for m in order]); b.invert_yaxis(); b.set_xlim(0, 100)
+b.set_yticks(y, [NAMES[m] for m in order]); b.invert_yaxis(); b.set_xlim(-3, 104); b.set_xticks([0, 20, 40, 60, 80, 100])
 b.set_xlabel("Percent (95% bootstrap CI)"); b.set_title("B. Finding any mechanical complication", loc="left")
 b.grid(axis="x", color=GRID, lw=0.6); b.set_axisbelow(True)
 from matplotlib.lines import Line2D
